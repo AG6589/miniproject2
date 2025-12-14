@@ -1,0 +1,30 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: url("/gansh-card-bg.png") no-repeat center center fixed;
+  background-size: cover;
+}
+
+.app-container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.circle-btn {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  border: none;
+  background: radial-gradient(circle, orange, red);
+  color: white;
+  font-size: 40px;
+  cursor: pointer;
+  box-shadow: 0 0 25px 10px rgba(255, 165, 0, 0.8);
+  transition: transform 0.3s;
+}
+
+.circle-btn:hover {
+  transform: scale(1.1);
+}
